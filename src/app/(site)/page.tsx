@@ -1,6 +1,7 @@
 import { Hero } from "@/components/sections/hero/hero";
 import { FullStack } from "@/components/sections/fullstack";
 import { About } from "@/components/sections/about";
+import { Pilot } from "@/components/sections/pilot";
 import { WorkGrid } from "@/components/sections/work-grid";
 import { CaseStudies } from "@/components/sections/case-studies";
 import { BookingStrip } from "@/components/sections/booking-strip";
@@ -24,6 +25,8 @@ export default function Home() {
       {/* Warp from the hero lands here — the full-stack cylinder splits apart */}
       <FullStack />
       <About />
+      {/* the person behind it: a childhood photo in an Airbus flight deck */}
+      <Pilot />
       <WorkGrid />
       {/* Featured case studies: a sideways gallery, each room in its client's colours */}
       <CaseStudies />
